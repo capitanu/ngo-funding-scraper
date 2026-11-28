@@ -401,18 +401,6 @@
         "technology"
       ]
     },
-    "ngohub_60aa367457bf": {
-      "first_seen": "2026-11-20T16:48:22.307584",
-      "title": "27NovConcurs de scurtmetraje pentru de\u021bin\u0103torii de carduri EYCA7 zile r\u0103mase",
-      "url": "https://www.eurodesk.ro/oportunitati/23187/concurs-de-scurtmetraje-pentru-detinatorii-de-carduri-eyca/",
-      "source": "ngohub",
-      "deadline": null,
-      "matched_keywords": [
-        "tineret",
-        "tineri",
-        "youth"
-      ]
-    },
     "ngohub_cf9593de800b": {
       "first_seen": "2026-11-21T15:58:04.244297",
       "title": "28NovProgramul de stagii IAESTE7 zile r\u0103mase",
@@ -467,7 +455,19 @@
       "matched_keywords": [
         "digital"
       ]
+    },
+    "ngohub_d57a0ec897ec": {
+      "first_seen": "2026-11-28T16:42:05.433665",
+      "title": "30NovApel pentru delega\u021bi tineri - Revitalizarea politicii2 zile r\u0103mase",
+      "url": "https://www.eurodesk.ro/oportunitati/21075/apel-pentru-delegati-tineri-revitalizarea-politicii/",
+      "source": "ngohub",
+      "deadline": null,
+      "matched_keywords": [
+        "tineret",
+        "tineri",
+        "youth"
+      ]
     }
   },
-  "last_updated": "2026-11-27T17:56:20.960684"
+  "last_updated": "2026-11-28T16:42:05.622977"
 }
