@@ -124,16 +124,6 @@
         "capacitare"
       ]
     },
-    "fonduri_structurale_3943e59e133e": {
-      "first_seen": "2026-11-26T18:13:38.601955",
-      "title": "Apel de finan\u021bare pentru dezvoltarea jocurilor video \u0219i a con\u021binutului digital imersiv",
-      "url": "https://www.fonduri-structurale.ro/finantari/2585/apel-de-finantare-pentru-dezvoltarea-jocurilor-video-si-a-continutului-digital-imersiv",
-      "source": "fonduri_structurale",
-      "deadline": null,
-      "matched_keywords": [
-        "digital"
-      ]
-    },
     "finantare_ro_c065ffe8e5ac": {
       "first_seen": "2026-11-30T20:56:49.138193",
       "title": "Start-up Nation 2017: Cei care au PFA vor putea obtine, pe o firma noua, pana la 200.000 RON de la stat",
@@ -400,7 +390,17 @@
         "youth",
         "cultural"
       ]
+    },
+    "ngohub_b53c62aa4dc1": {
+      "first_seen": "2026-12-03T09:56:22.555560",
+      "title": "4DecdanceWEB - Program european de burse pentru dans contemporan1 zi r\u0103mas\u0103",
+      "url": "https://www.eurodesk.ro/oportunitati/19665/danceweb-program-european-de-burse-pentru-dans-contemporan/",
+      "source": "ngohub",
+      "deadline": null,
+      "matched_keywords": [
+        "tineri"
+      ]
     }
   },
-  "last_updated": "2026-12-02T05:31:32.673619"
+  "last_updated": "2026-12-03T09:56:22.752906"
 }
