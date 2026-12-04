@@ -179,28 +179,6 @@
         "digitalizare"
       ]
     },
-    "finantare_ro_586c2e50fe52": {
-      "first_seen": "2026-11-30T20:56:49.158405",
-      "title": "Apel de proiecte privind Memoria European\u0103 CERV-2026-CITIZENS-REM-TRANSITION: Finan\u021bare european\u0103 pentru memoria tranzi\u021biilor democratice \u0219i consolidarea valorilor europene",
-      "url": "https://www.finantare.ro/apel-de-proiecte-privind-memoria-europeana-cerv-2026-citizens-rem-transition-finantare-europeana-pentru-memoria-tranzitiilor-democratice-si-consolidarea-valorilor-europene.html",
-      "source": "finantare_ro",
-      "deadline": null,
-      "matched_keywords": [
-        "culturale"
-      ]
-    },
-    "finantare_ro_ba862d3ab894": {
-      "first_seen": "2026-11-30T20:56:49.160581",
-      "title": "Apel de finan\u021bare \u2013 5 milioane EUR pentru traducerea, publicarea \u0219i promovarea operelor literare europene",
-      "url": "https://www.finantare.ro/apel-de-finantare-5-milioane-eur-pentru-traducerea-publicarea-si-promovarea-operelor-literare-europene.html",
-      "source": "finantare_ro",
-      "deadline": null,
-      "matched_keywords": [
-        "tineri",
-        "copii",
-        "culturale"
-      ]
-    },
     "finantare_ro_4d68bd4b34a2": {
       "first_seen": "2026-11-30T20:56:49.161768",
       "title": "POCU: Ghidul \u201eM\u0103suri pentru tinerii NEET II- Subven\u021bionarea locurilor de munc\u0103\u201d",
@@ -368,17 +346,6 @@
         "voluntariat"
       ]
     },
-    "ngohub_d0db7f858114": {
-      "first_seen": "2026-12-02T05:31:32.562453",
-      "title": "3DecBurse IED pentru studii universitare de licen\u021b\u01031 zi r\u0103mas\u0103",
-      "url": "https://www.eurodesk.ro/oportunitati/19740/burse-ied-pentru-studii-universitare-de-licenta/",
-      "source": "ngohub",
-      "deadline": null,
-      "matched_keywords": [
-        "tineret",
-        "tineri"
-      ]
-    },
     "ngohub_47133a0d2b69": {
       "first_seen": "2026-12-02T05:31:32.564126",
       "title": "4DecProgramul Leaders Europe2 zile r\u0103mase",
@@ -400,7 +367,51 @@
       "matched_keywords": [
         "tineri"
       ]
+    },
+    "finantare_ro_e4b1b94f0939": {
+      "first_seen": "2026-12-04T16:42:51.448312",
+      "title": "ReSTART: Femei pe pia\u021ba muncii",
+      "url": "https://www.finantare.ro/restart-femei-pe-piata-muncii.html",
+      "source": "finantare_ro",
+      "deadline": "29 ianuarie 2027",
+      "matched_keywords": [
+        "ong",
+        "incluziune"
+      ]
+    },
+    "finantare_ro_e9571c0a1420": {
+      "first_seen": "2026-12-04T16:42:51.449572",
+      "title": "22,3 mil. euro pentru reintegrarea social\u0103 \u0219i profesional\u0103 a persoanelor eliberate din penitenciar",
+      "url": "https://www.finantare.ro/223-mil-euro-pentru-reintegrarea-sociala-si-profesionala-a-persoanelor-eliberate-din-penitenciar.html",
+      "source": "finantare_ro",
+      "deadline": null,
+      "matched_keywords": [
+        "comunitate",
+        "incluziune"
+      ]
+    },
+    "finantare_ro_e8d82d23360f": {
+      "first_seen": "2026-12-04T16:42:51.451693",
+      "title": "Apel Creative Innovation Lab \u2013 Programul Europa Creativ\u0103 \u2013 Componenta transsectorial\u0103",
+      "url": "https://www.finantare.ro/apel-creative-innovation-lab-programul-europa-creativa-componenta-transsectoriala.html",
+      "source": "finantare_ro",
+      "deadline": null,
+      "matched_keywords": [
+        "cultural",
+        "culturale",
+        "innovation"
+      ]
+    },
+    "finantare_ro_7421c7edb1f4": {
+      "first_seen": "2026-12-04T16:42:51.453667",
+      "title": "Finan\u021bare european\u0103 de p\u00e2n\u0103 la 50.000 de euro pentru IMM-uri prin apelul deschis PhotonQBoost \u00een domeniile fotonicii \u0219i tehnologiilor cuantice",
+      "url": "https://www.finantare.ro/finantare-europeana-de-pana-la-50-000-de-euro-pentru-imm-uri-prin-apelul-deschis-photonqboost-in-domeniile-fotonicii-si-tehnologiilor-cuantice.html",
+      "source": "finantare_ro",
+      "deadline": "19 ianuarie 2027",
+      "matched_keywords": [
+        "granturi"
+      ]
     }
   },
-  "last_updated": "2026-12-03T09:56:22.752906"
+  "last_updated": "2026-12-04T16:42:52.427669"
 }
