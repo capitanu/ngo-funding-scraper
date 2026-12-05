@@ -346,28 +346,6 @@
         "voluntariat"
       ]
     },
-    "ngohub_47133a0d2b69": {
-      "first_seen": "2026-12-02T05:31:32.564126",
-      "title": "4DecProgramul Leaders Europe2 zile r\u0103mase",
-      "url": "https://www.eurodesk.ro/oportunitati/23240/programul-leaders-europe/",
-      "source": "ngohub",
-      "deadline": null,
-      "matched_keywords": [
-        "tineri",
-        "youth",
-        "cultural"
-      ]
-    },
-    "ngohub_b53c62aa4dc1": {
-      "first_seen": "2026-12-03T09:56:22.555560",
-      "title": "4DecdanceWEB - Program european de burse pentru dans contemporan1 zi r\u0103mas\u0103",
-      "url": "https://www.eurodesk.ro/oportunitati/19665/danceweb-program-european-de-burse-pentru-dans-contemporan/",
-      "source": "ngohub",
-      "deadline": null,
-      "matched_keywords": [
-        "tineri"
-      ]
-    },
     "finantare_ro_e4b1b94f0939": {
       "first_seen": "2026-12-04T16:42:51.448312",
       "title": "ReSTART: Femei pe pia\u021ba muncii",
@@ -413,5 +391,5 @@
       ]
     }
   },
-  "last_updated": "2026-12-04T16:42:52.427669"
+  "last_updated": "2026-12-05T16:53:51.693851"
 }
