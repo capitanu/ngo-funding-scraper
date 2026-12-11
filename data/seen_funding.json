@@ -312,17 +312,6 @@
         "voluntariat"
       ]
     },
-    "ngohub_0051f68695c6": {
-      "first_seen": "2026-11-30T20:56:49.233025",
-      "title": "Apel pentru candidaturi: Orchestra Erasmus 2027",
-      "url": "https://www.eurodesk.ro/apel-pentru-candidaturi-orchestra-erasmus-2027/",
-      "source": "ngohub",
-      "deadline": null,
-      "matched_keywords": [
-        "tineri",
-        "culturale"
-      ]
-    },
     "ngohub_f84387b4fd60": {
       "first_seen": "2026-11-30T20:56:49.235257",
       "title": "StudiuDescoper\u0103 burse \u0219i programe interna\u021bionale de formare.Afl\u0103 mai multe",
@@ -393,7 +382,40 @@
         "granturi",
         "digitalizare"
       ]
+    },
+    "ngohub_cf9593de800b": {
+      "first_seen": "2026-12-11T01:15:19.111288",
+      "title": "12DecProgramul de stagii IAESTE1 zi r\u0103mas\u0103",
+      "url": "https://www.eurodesk.ro/oportunitati/21032/programul-de-stagii-iaeste/",
+      "source": "ngohub",
+      "deadline": null,
+      "matched_keywords": [
+        "tineret",
+        "tineri"
+      ]
+    },
+    "ngohub_5ec09809a47c": {
+      "first_seen": "2026-12-11T01:15:19.113571",
+      "title": "13DecProgram de stagii de practic\u0103 la NATO2 zile r\u0103mase",
+      "url": "https://www.eurodesk.ro/oportunitati/19706/program-de-stagii-de-practica-la-nato/",
+      "source": "ngohub",
+      "deadline": null,
+      "matched_keywords": [
+        "tineri"
+      ]
+    },
+    "ngohub_8ee31ecf05f4": {
+      "first_seen": "2026-12-11T01:15:19.115756",
+      "title": "13DecProgramul Tinerilor Creatori2 zile r\u0103mase",
+      "url": "https://www.eurodesk.ro/oportunitati/22733/programul-tinerilor-creatori/",
+      "source": "ngohub",
+      "deadline": null,
+      "matched_keywords": [
+        "tineri",
+        "youth",
+        "voluntariat"
+      ]
     }
   },
-  "last_updated": "2026-12-09T23:11:47.334510"
+  "last_updated": "2026-12-11T01:15:19.376213"
 }
