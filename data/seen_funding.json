@@ -369,17 +369,6 @@
         "granturi"
       ]
     },
-    "ngohub_cf9593de800b": {
-      "first_seen": "2026-12-11T01:15:19.111288",
-      "title": "12DecProgramul de stagii IAESTE1 zi r\u0103mas\u0103",
-      "url": "https://www.eurodesk.ro/oportunitati/21032/programul-de-stagii-iaeste/",
-      "source": "ngohub",
-      "deadline": null,
-      "matched_keywords": [
-        "tineret",
-        "tineri"
-      ]
-    },
     "ngohub_5ec09809a47c": {
       "first_seen": "2026-12-11T01:15:19.113571",
       "title": "13DecProgram de stagii de practic\u0103 la NATO2 zile r\u0103mase",
@@ -403,5 +392,5 @@
       ]
     }
   },
-  "last_updated": "2026-12-12T01:16:36.167563"
+  "last_updated": "2026-12-12T23:48:37.447619"
 }
