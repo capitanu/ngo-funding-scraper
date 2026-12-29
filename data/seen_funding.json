@@ -361,17 +361,6 @@
         "voluntariat"
       ]
     },
-    "ngohub_cf9593de800b": {
-      "first_seen": "2026-12-22T15:38:58.705342",
-      "title": "28DecProgramul de stagii IAESTE6 zile r\u0103mase",
-      "url": "https://www.eurodesk.ro/oportunitati/21032/programul-de-stagii-iaeste/",
-      "source": "ngohub",
-      "deadline": null,
-      "matched_keywords": [
-        "tineret",
-        "tineri"
-      ]
-    },
     "ngohub_2f68a297dd0c": {
       "first_seen": "2026-12-22T15:38:58.706681",
       "title": "30DecBursa Millennium8 zile r\u0103mase",
@@ -392,7 +381,27 @@
       "matched_keywords": [
         "tineri"
       ]
+    },
+    "fonduri_structurale_14c5574ae36b": {
+      "first_seen": "2026-12-29T16:18:02.948304",
+      "title": "PR Vest: S-a lansat apelul pentru patrimoniul cultural PNRRAgen\u021bia pentru Dezvoltare Regional\u0103 Vest a publicat luna aceasta ghidul solicitantului \u201ePatrimoniul cultural PNRR\u201d.Solicitan\u021bii eligibili sunt:Unit\u0103\u021bi...29 Decembrie 2026Cite\u0219te articolul",
+      "url": "https://www.fonduri-structurale.ro/stiri/42164/pr-vest-s-a-lansat-apelul-pentru-patrimoniul-cultural-pnrr",
+      "source": "fonduri_structurale",
+      "deadline": null,
+      "matched_keywords": [
+        "cultural"
+      ]
+    },
+    "fonduri_structurale_1b40eb2db9f4": {
+      "first_seen": "2026-12-29T16:18:02.948625",
+      "title": "PCIDIF: Note de clarificare pe apelurile pentru proiecte de CDI pentru consor\u021bii tematice \u00eentre parteneri publici-priva\u021bi \u0219i pentru proiecte \u00een domeniul tehnologiilor avansateAutoritatea de Management pentru Programul Cre\u0219tere Inteligent\u0103, Digitalizare \u0219i Instrumente Financiare 2021-2027 a publicat ast\u0103zi, 29 decembrie 2026...29 Decembrie 2026Cite\u0219te articolul",
+      "url": "https://www.fonduri-structurale.ro/stiri/42163/pcidif-note-de-clarificare-pe-apelurile-pentru-proiecte-de-cdi-pentru-consortii-tematice-intre-parteneri-publici-privati-si-pentru-proiecte-in-domeniul-tehnologiilor-avansate",
+      "source": "fonduri_structurale",
+      "deadline": null,
+      "matched_keywords": [
+        "digitalizare"
+      ]
     }
   },
-  "last_updated": "2026-12-28T18:44:35.408921"
+  "last_updated": "2026-12-29T16:18:03.278745"
 }
