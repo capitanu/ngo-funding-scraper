@@ -361,17 +361,6 @@
         "voluntariat"
       ]
     },
-    "ngohub_2f68a297dd0c": {
-      "first_seen": "2026-12-22T15:38:58.706681",
-      "title": "30DecBursa Millennium8 zile r\u0103mase",
-      "url": "https://www.eurodesk.ro/oportunitati/22641/bursa-millennium/",
-      "source": "ngohub",
-      "deadline": null,
-      "matched_keywords": [
-        "tineret",
-        "tineri"
-      ]
-    },
     "ngohub_b27ded60d08b": {
       "first_seen": "2026-12-23T15:37:00.339806",
       "title": "31DecProgramul de stagii al OCDE8 zile r\u0103mase",
@@ -382,27 +371,36 @@
         "tineri"
       ]
     },
-    "fonduri_structurale_5d15dde0c5aa": {
-      "first_seen": "2026-12-30T15:52:49.315669",
-      "title": "PIDS: Lista intermediar\u0103 nr. 1 a proiectelor aprobate \u00een evaluarea calitativ\u0103 pe apelul privind asigurarea de locuin\u021be sociale pentru persoanele vulnerabile - relansare 2025Autoritatea de Management pentru Programul Incluziune \u0219i Demnitate Social\u0103 a publicat ast\u0103zi, 30 decembrie 2026, lsta intermediar\u0103 nr. 1 a proiectelor...30 Decembrie 2026Cite\u0219te articolul",
-      "url": "https://www.fonduri-structurale.ro/stiri/42172/pids-lista-intermediara-nr-1-a-proiectelor-aprobate-in-evaluarea-calitativa-pe-apelul-privind-asigurarea-de-locuinte-sociale-pentru-persoanele-vulnerabile-relansare-2025",
+    "fonduri_structurale_ceeee3054490": {
+      "first_seen": "2026-12-31T16:04:30.269993",
+      "title": "PIDS: Consultare public\u0103 pe apelul pentru furnizarea de servicii sociale integrate pentru victimele violen\u021bei domestice - ITI Delta Dun\u0103riiAutoritatea de Management pentru Programul Incluziune \u0219i Demnitate Social\u0103 din cadrul Ministerului Investi\u021biilor \u0219i Proiectelor Europene a lansat ieri...31 Decembrie 2026Cite\u0219te articolul",
+      "url": "https://www.fonduri-structurale.ro/stiri/42179/pids-consultare-publica-pe-apelul-pentru-furnizarea-de-servicii-sociale-integrate-pentru-victimele-violentei-domestice-iti-delta-dunarii",
       "source": "fonduri_structurale",
       "deadline": null,
       "matched_keywords": [
         "incluziune"
       ]
     },
-    "fonduri_structurale_f707ebddd155": {
-      "first_seen": "2026-12-30T15:52:49.316887",
-      "title": "Oportunitate de finan\u021bare pentru ONG-uri \u0219i asocia\u021bii de tineret privind promovarea ac\u021biunilor climaticeWWF-Rom\u00e2nia, prin Fondul Mondial pentru Natura, a lansat luni, 28 decembrie 2026, \u00een cadrul proiectului european LIFE ASAP, un concurs de proiecte pri...30 Decembrie 2026Cite\u0219te articolul",
-      "url": "https://www.fonduri-structurale.ro/stiri/42168/oportunitate-de-finantare-pentru-ong-uri-si-asociatii-de-tineret-privind-promovarea-actiunilor-climatice",
+    "fonduri_structurale_e8c8ea787a31": {
+      "first_seen": "2026-12-31T16:04:30.270277",
+      "title": "PR Sud-Vest Oltenia: A fost prelungit\u0103 depunerea proiectelor pentru finan\u021barea patrimoniului cultural \u0219i a turismului ruralAutoritatea de Management pentru Programul Regional Sud-Vest Oltenia 2021-2027 a anun\u021bat mar\u021bi, 29 decembrie 2026, prelungirea termenelor de depunere ...31 Decembrie 2026Cite\u0219te articolul",
+      "url": "https://www.fonduri-structurale.ro/stiri/42178/pr-sud-vest-oltenia-a-fost-prelungita-depunerea-proiectelor-pentru-finantarea-patrimoniului-cultural-si-a-turismului-rural",
       "source": "fonduri_structurale",
       "deadline": null,
       "matched_keywords": [
-        "tineret",
-        "ong"
+        "cultural"
+      ]
+    },
+    "fonduri_structurale_d8a5456deee3": {
+      "first_seen": "2026-12-31T16:04:30.271287",
+      "title": "PIDS: Modific\u0103ri pe apelul pentru asigurarea alimentelor de baz\u0103/mese calde pentru persoanele defavorizateAutoritatea de Management pentru Programul Incluziune \u0219i Demnitate Social\u0103 din cadrul Ministerului Investi\u021biilor \u0219i Proiectelor Europene a publicat s\u0103...31 Decembrie 2026Cite\u0219te articolul",
+      "url": "https://www.fonduri-structurale.ro/stiri/42174/pids-modificari-pe-apelul-pentru-asigurarea-alimentelor-de-baza-mese-calde-pentru-persoanele-defavorizate",
+      "source": "fonduri_structurale",
+      "deadline": null,
+      "matched_keywords": [
+        "incluziune"
       ]
     }
   },
-  "last_updated": "2026-12-30T15:52:49.558543"
+  "last_updated": "2026-12-31T16:04:30.518771"
 }
