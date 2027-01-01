@@ -361,16 +361,6 @@
         "voluntariat"
       ]
     },
-    "ngohub_b27ded60d08b": {
-      "first_seen": "2026-12-23T15:37:00.339806",
-      "title": "31DecProgramul de stagii al OCDE8 zile r\u0103mase",
-      "url": "https://www.eurodesk.ro/oportunitati/21165/programul-de-stagii-al-ocde/",
-      "source": "ngohub",
-      "deadline": null,
-      "matched_keywords": [
-        "tineri"
-      ]
-    },
     "fonduri_structurale_ceeee3054490": {
       "first_seen": "2026-12-31T16:04:30.269993",
       "title": "PIDS: Consultare public\u0103 pe apelul pentru furnizarea de servicii sociale integrate pentru victimele violen\u021bei domestice - ITI Delta Dun\u0103riiAutoritatea de Management pentru Programul Incluziune \u0219i Demnitate Social\u0103 din cadrul Ministerului Investi\u021biilor \u0219i Proiectelor Europene a lansat ieri...31 Decembrie 2026Cite\u0219te articolul",
@@ -381,26 +371,48 @@
         "incluziune"
       ]
     },
-    "fonduri_structurale_e8c8ea787a31": {
-      "first_seen": "2026-12-31T16:04:30.270277",
-      "title": "PR Sud-Vest Oltenia: A fost prelungit\u0103 depunerea proiectelor pentru finan\u021barea patrimoniului cultural \u0219i a turismului ruralAutoritatea de Management pentru Programul Regional Sud-Vest Oltenia 2021-2027 a anun\u021bat mar\u021bi, 29 decembrie 2026, prelungirea termenelor de depunere ...31 Decembrie 2026Cite\u0219te articolul",
-      "url": "https://www.fonduri-structurale.ro/stiri/42178/pr-sud-vest-oltenia-a-fost-prelungita-depunerea-proiectelor-pentru-finantarea-patrimoniului-cultural-si-a-turismului-rural",
+    "fonduri_structurale_e0d9992cc2ff": {
+      "first_seen": "2027-01-01T16:28:27.197964",
+      "title": "PIDS: Modific\u0103ri la ghidul \u201eOrient\u0103ri pentru GAL \u00een vederea implement\u0103rii componentei cu finan\u021bare din FSE+ a SDL din mediul rural \u0219i din ora\u0219e \u0219i municipii cu mai pu\u021bin de 20.000 de locuitori\u201dAutoritatea de Management pentru Programul Incluziune \u0219i Demnitate Sociala din cadrul Ministerului Investi\u021biilor \u0219i Proiectelor Europene a publicat s\u0103...1 Ianuarie 2027Cite\u0219te articolul",
+      "url": "https://www.fonduri-structurale.ro/stiri/42182/pids-modificari-la-ghidul-orientari-pentru-gal-in-vederea-implementarii-componentei-cu-finantare-din-fse-a-sdl-din-mediul-rural-si-din-orase-si-municipii-cu-mai-putin-de-20-000-de-locuitori",
+      "source": "fonduri_structurale",
+      "deadline": null,
+      "matched_keywords": [
+        "incluziune"
+      ]
+    },
+    "fonduri_structurale_a23d0b078374": {
+      "first_seen": "2027-01-01T16:28:27.198281",
+      "title": "PR Sud-Est: S-a lansat apelul pentru valorificarea poten\u021bialului turistic \u0219i conservarea patrimoniului cultural \u00een zone non-urbane, ITI Delta Dun\u0103riiADR SE, \u00een calitate de Autoritate de Management pentru Programul Regional Sud-Est 2021-2027, a lansat mar\u021bi, 29 decembrie 2026, apelul necompetitiv de...1 Ianuarie 2027Cite\u0219te articolul",
+      "url": "https://www.fonduri-structurale.ro/stiri/42181/pr-sud-est-s-a-lansat-apelul-pentru-valorificarea-potentialului-turistic-si-conservarea-patrimoniului-cultural-in-zone-non-urbane-iti-delta-dunarii",
       "source": "fonduri_structurale",
       "deadline": null,
       "matched_keywords": [
         "cultural"
       ]
     },
-    "fonduri_structurale_d8a5456deee3": {
-      "first_seen": "2026-12-31T16:04:30.271287",
-      "title": "PIDS: Modific\u0103ri pe apelul pentru asigurarea alimentelor de baz\u0103/mese calde pentru persoanele defavorizateAutoritatea de Management pentru Programul Incluziune \u0219i Demnitate Social\u0103 din cadrul Ministerului Investi\u021biilor \u0219i Proiectelor Europene a publicat s\u0103...31 Decembrie 2026Cite\u0219te articolul",
-      "url": "https://www.fonduri-structurale.ro/stiri/42174/pids-modificari-pe-apelul-pentru-asigurarea-alimentelor-de-baza-mese-calde-pentru-persoanele-defavorizate",
-      "source": "fonduri_structurale",
+    "ngohub_cf9593de800b": {
+      "first_seen": "2027-01-01T16:28:27.246578",
+      "title": "1IanProgramul de stagii IAESTEUltima zi!",
+      "url": "https://www.eurodesk.ro/oportunitati/21032/programul-de-stagii-iaeste/",
+      "source": "ngohub",
       "deadline": null,
       "matched_keywords": [
-        "incluziune"
+        "tineret",
+        "tineri"
+      ]
+    },
+    "ngohub_45b5fd62cb23": {
+      "first_seen": "2027-01-01T16:28:27.248922",
+      "title": "5IanProgramul de stagii UNICEF4 zile r\u0103mase",
+      "url": "https://www.eurodesk.ro/oportunitati/21033/programul-de-stagii-unicef/",
+      "source": "ngohub",
+      "deadline": null,
+      "matched_keywords": [
+        "tineret",
+        "tineri"
       ]
     }
   },
-  "last_updated": "2026-12-31T16:04:30.518771"
+  "last_updated": "2027-01-01T16:28:27.911898"
 }
